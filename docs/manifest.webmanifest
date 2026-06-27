@@ -1,0 +1,19 @@
+{
+  "name": "點亮台灣",
+  "short_name": "點亮台灣",
+  "description": "以台灣鄉鎮市區為收集單位的遊戲化打卡 PWA prototype。",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0f766e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
